@@ -1,0 +1,93 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>2-20170320_164130(0(540.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>152.0</xmin>
+            <ymin>314.0</ymin>
+            <xmax>176.0</xmax>
+            <ymax>350.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>485.0</xmin>
+            <ymin>364.0</ymin>
+            <xmax>513.0</xmax>
+            <ymax>386.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>537.0</xmin>
+            <ymin>573.0</ymin>
+            <xmax>564.0</xmax>
+            <ymax>600.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>197.0</xmin>
+            <ymin>540.0</ymin>
+            <xmax>230.0</xmax>
+            <ymax>557.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>193.0</xmin>
+            <ymin>583.0</ymin>
+            <xmax>226.0</xmax>
+            <ymax>603.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>314.0</xmin>
+            <ymin>155.0</ymin>
+            <xmax>343.0</xmax>
+            <ymax>178.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Thripidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>171.0</xmin>
+            <ymin>371.0</ymin>
+            <xmax>191.0</xmax>
+            <ymax>387.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

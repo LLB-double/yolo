@@ -1,0 +1,45 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>5-20170301-15(540(450.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>349.0</xmin>
+            <ymin>31.0</ymin>
+            <xmax>384.0</xmax>
+            <ymax>76.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>569.0</xmin>
+            <ymin>171.0</ymin>
+            <xmax>604.0</xmax>
+            <ymax>210.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>44.0</xmin>
+            <ymin>134.0</ymin>
+            <xmax>76.0</xmax>
+            <ymax>183.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

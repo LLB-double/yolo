@@ -1,0 +1,81 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>1-20170302-14(184(786.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>313.0</xmin>
+            <ymin>103.0</ymin>
+            <xmax>421.0</xmax>
+            <ymax>168.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>31.0</xmin>
+            <ymin>399.0</ymin>
+            <xmax>65.0</xmax>
+            <ymax>433.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>425.0</xmin>
+            <ymin>269.0</ymin>
+            <xmax>459.0</xmax>
+            <ymax>299.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>313.0</xmin>
+            <ymin>103.0</ymin>
+            <xmax>421.0</xmax>
+            <ymax>168.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>31.0</xmin>
+            <ymin>399.0</ymin>
+            <xmax>65.0</xmax>
+            <ymax>433.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>425.0</xmin>
+            <ymin>269.0</ymin>
+            <xmax>459.0</xmax>
+            <ymax>299.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

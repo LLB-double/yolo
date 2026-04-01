@@ -1,0 +1,105 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>1-20170313_084145(184(786.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>326.0</xmin>
+            <ymin>52.0</ymin>
+            <xmax>360.0</xmax>
+            <ymax>84.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>611.0</xmin>
+            <ymin>563.0</ymin>
+            <xmax>640.0</xmax>
+            <ymax>591.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>264.0</xmin>
+            <ymin>427.0</ymin>
+            <xmax>291.0</xmax>
+            <ymax>453.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>14.0</xmin>
+            <ymin>524.0</ymin>
+            <xmax>46.0</xmax>
+            <ymax>545.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>326.0</xmin>
+            <ymin>52.0</ymin>
+            <xmax>360.0</xmax>
+            <ymax>84.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>611.0</xmin>
+            <ymin>563.0</ymin>
+            <xmax>640.0</xmax>
+            <ymax>591.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>264.0</xmin>
+            <ymin>427.0</ymin>
+            <xmax>291.0</xmax>
+            <ymax>453.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>14.0</xmin>
+            <ymin>524.0</ymin>
+            <xmax>46.0</xmax>
+            <ymax>545.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

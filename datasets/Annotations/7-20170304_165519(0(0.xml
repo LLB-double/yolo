@@ -1,0 +1,45 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>7-20170304_165519(0(0.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>Syrphidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>123.0</xmin>
+            <ymin>457.0</ymin>
+            <xmax>291.0</xmax>
+            <ymax>551.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Syrphidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>185.0</xmin>
+            <ymin>550.0</ymin>
+            <xmax>324.0</xmax>
+            <ymax>621.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>87.0</xmin>
+            <ymin>609.0</ymin>
+            <xmax>122.0</xmax>
+            <ymax>626.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

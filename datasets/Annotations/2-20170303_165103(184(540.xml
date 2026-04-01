@@ -1,0 +1,81 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>2-20170303_165103(184(540.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>215.0</xmin>
+            <ymin>196.0</ymin>
+            <xmax>259.0</xmax>
+            <ymax>230.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>479.0</xmin>
+            <ymin>219.0</ymin>
+            <xmax>527.0</xmax>
+            <ymax>251.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>400.0</xmin>
+            <ymin>87.0</ymin>
+            <xmax>433.0</xmax>
+            <ymax>121.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>604.0</xmin>
+            <ymin>550.0</ymin>
+            <xmax>634.0</xmax>
+            <ymax>583.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>447.0</xmin>
+            <ymin>424.0</ymin>
+            <xmax>483.0</xmax>
+            <ymax>459.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Thripidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>549.0</xmin>
+            <ymin>519.0</ymin>
+            <xmax>572.0</xmax>
+            <ymax>537.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

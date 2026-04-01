@@ -1,0 +1,33 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>4-20170302-06(0(0.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>Syrphidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>284.0</xmin>
+            <ymin>313.0</ymin>
+            <xmax>401.0</xmax>
+            <ymax>423.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Syrphidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>298.0</xmin>
+            <ymin>490.0</ymin>
+            <xmax>411.0</xmax>
+            <ymax>631.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

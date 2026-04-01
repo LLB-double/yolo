@@ -1,0 +1,45 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>5-IMG_20170310_165725(797(450.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>34.0</xmin>
+            <ymin>17.0</ymin>
+            <xmax>81.0</xmax>
+            <ymax>120.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>306.0</xmin>
+            <ymin>227.0</ymin>
+            <xmax>348.0</xmax>
+            <ymax>269.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>394.0</xmin>
+            <ymin>589.0</ymin>
+            <xmax>446.0</xmax>
+            <ymax>639.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

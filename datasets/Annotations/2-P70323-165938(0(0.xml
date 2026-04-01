@@ -1,0 +1,93 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>2-P70323-165938(0(0.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>436.0</xmin>
+            <ymin>165.0</ymin>
+            <xmax>561.0</xmax>
+            <ymax>194.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>461.0</xmin>
+            <ymin>307.0</ymin>
+            <xmax>528.0</xmax>
+            <ymax>371.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>494.0</xmin>
+            <ymin>129.0</ymin>
+            <xmax>514.0</xmax>
+            <ymax>159.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>589.0</xmin>
+            <ymin>503.0</ymin>
+            <xmax>612.0</xmax>
+            <ymax>535.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>598.0</xmin>
+            <ymin>479.0</ymin>
+            <xmax>616.0</xmax>
+            <ymax>498.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>536.0</xmin>
+            <ymin>378.0</ymin>
+            <xmax>573.0</xmax>
+            <ymax>396.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>553.0</xmin>
+            <ymin>293.0</ymin>
+            <xmax>580.0</xmax>
+            <ymax>323.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

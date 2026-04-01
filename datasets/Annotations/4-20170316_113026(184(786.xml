@@ -1,0 +1,45 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>4-20170316_113026(184(786.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>361.0</xmin>
+            <ymin>296.0</ymin>
+            <xmax>433.0</xmax>
+            <ymax>393.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>159.0</xmin>
+            <ymin>231.0</ymin>
+            <xmax>187.0</xmax>
+            <ymax>252.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Thripidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>68.0</xmin>
+            <ymin>570.0</ymin>
+            <xmax>93.0</xmax>
+            <ymax>583.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

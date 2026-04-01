@@ -1,0 +1,57 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>6-20170317_165717(134(0.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>322.0</xmin>
+            <ymin>191.0</ymin>
+            <xmax>354.0</xmax>
+            <ymax>217.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>153.0</xmin>
+            <ymin>15.0</ymin>
+            <xmax>178.0</xmax>
+            <ymax>35.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>47.0</xmin>
+            <ymin>379.0</ymin>
+            <xmax>72.0</xmax>
+            <ymax>400.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>503.0</xmin>
+            <ymin>16.0</ymin>
+            <xmax>530.0</xmax>
+            <ymax>39.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

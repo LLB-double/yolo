@@ -1,0 +1,69 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>5-20170318_155852(0(0.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>21.0</xmin>
+            <ymin>374.0</ymin>
+            <xmax>62.0</xmax>
+            <ymax>444.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>558.0</xmin>
+            <ymin>398.0</ymin>
+            <xmax>589.0</xmax>
+            <ymax>421.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>458.0</xmin>
+            <ymin>362.0</ymin>
+            <xmax>481.0</xmax>
+            <ymax>388.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>529.0</xmin>
+            <ymin>459.0</ymin>
+            <xmax>561.0</xmax>
+            <ymax>484.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>416.0</xmin>
+            <ymin>568.0</ymin>
+            <xmax>441.0</xmax>
+            <ymax>587.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

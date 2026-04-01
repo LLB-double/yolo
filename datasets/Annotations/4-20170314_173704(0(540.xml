@@ -1,0 +1,57 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>4-20170314_173704(0(540.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>426.0</xmin>
+            <ymin>188.0</ymin>
+            <xmax>521.0</xmax>
+            <ymax>224.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Syrphidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>269.0</xmin>
+            <ymin>402.0</ymin>
+            <xmax>372.0</xmax>
+            <ymax>483.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>48.0</xmin>
+            <ymin>603.0</ymin>
+            <xmax>69.0</xmax>
+            <ymax>614.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>229.0</xmin>
+            <ymin>235.0</ymin>
+            <xmax>263.0</xmax>
+            <ymax>255.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

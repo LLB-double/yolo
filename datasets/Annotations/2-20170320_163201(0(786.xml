@@ -1,0 +1,93 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>2-20170320_163201(0(786.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>69.0</xmin>
+            <ymin>1.0</ymin>
+            <xmax>164.0</xmax>
+            <ymax>54.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>453.0</xmin>
+            <ymin>20.0</ymin>
+            <xmax>488.0</xmax>
+            <ymax>36.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>592.0</xmin>
+            <ymin>497.0</ymin>
+            <xmax>640.0</xmax>
+            <ymax>540.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>310.0</xmin>
+            <ymin>545.0</ymin>
+            <xmax>327.0</xmax>
+            <ymax>558.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>bemisia tabaci gennadius</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>350.0</xmin>
+            <ymin>550.0</ymin>
+            <xmax>362.0</xmax>
+            <ymax>568.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>593.0</xmin>
+            <ymin>277.0</ymin>
+            <xmax>618.0</xmax>
+            <ymax>300.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Thripidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>406.0</xmin>
+            <ymin>355.0</ymin>
+            <xmax>423.0</xmax>
+            <ymax>381.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

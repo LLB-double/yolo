@@ -1,0 +1,33 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>mmexport1489315188176(349(0.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>14.0</xmin>
+            <ymin>548.0</ymin>
+            <xmax>48.0</xmax>
+            <ymax>564.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Syrphidae</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>259.0</xmin>
+            <ymin>450.0</ymin>
+            <xmax>293.0</xmax>
+            <ymax>484.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

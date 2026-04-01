@@ -1,0 +1,69 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>6-IMG_20170324_155102(0(450.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>511.0</xmin>
+            <ymin>512.0</ymin>
+            <xmax>602.0</xmax>
+            <ymax>577.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>227.0</xmin>
+            <ymin>213.0</ymin>
+            <xmax>252.0</xmax>
+            <ymax>244.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>334.0</xmin>
+            <ymin>22.0</ymin>
+            <xmax>371.0</xmax>
+            <ymax>49.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>487.0</xmin>
+            <ymin>191.0</ymin>
+            <xmax>511.0</xmax>
+            <ymax>233.0</ymax>
+        </bndbox>
+    </object>
+    <object>
+        <name>Phyllotreta striolata</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>492.0</xmin>
+            <ymin>1.0</ymin>
+            <xmax>526.0</xmax>
+            <ymax>42.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

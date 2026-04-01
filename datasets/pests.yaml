@@ -1,0 +1,9 @@
+train: datasets/train.txt
+val: datasets/val.txt
+test: datasets/test.txt
+
+# number of classes
+nc: 5
+
+# class names
+names: ['diamondback moth','bemisia tabaci gennadius','Syrphidae','Phyllotreta striolata','Thripidae']

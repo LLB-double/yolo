@@ -1,0 +1,21 @@
+<annotation>
+    <folder>VOC2007</folder>
+    <filename>5-IMG_20170325_165250(797(450.jpg</filename>
+    <size>
+        <width>640</width>
+        <height>640</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>diamondback moth</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>513.0</xmin>
+            <ymin>171.0</ymin>
+            <xmax>567.0</xmax>
+            <ymax>253.0</ymax>
+        </bndbox>
+    </object>
+</annotation>

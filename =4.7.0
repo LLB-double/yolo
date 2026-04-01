@@ -1,0 +1,10 @@
+Requirement already satisfied: typing-extensions in /home/moco/anaconda3/envs/yolov5/lib/python3.9/site-packages (4.1.1)
+Collecting typing-extensions
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Installing collected packages: typing-extensions
+  Attempting uninstall: typing-extensions
+    Found existing installation: typing_extensions 4.1.1
+    Uninstalling typing_extensions-4.1.1:
+      Successfully uninstalled typing_extensions-4.1.1
+Successfully installed typing-extensions-4.12.2
